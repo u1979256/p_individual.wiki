@@ -1,0 +1,1 @@
+El token personal lo he obtenido buscando en internet instrucciones y he hecho cada paso que habia, entrado en las opciones del perfil, opciones de desarollador, token de acceso personal. Le he puesto un nombre, una fecha de expiracion y he elegido los (scopes deseados).
